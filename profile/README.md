@@ -1,10 +1,13 @@
 # IoTDB Ecosystem
 
+English | [中文](#中文简介)
+
 Community-built connectors, adapters and tools for **Apache IoTDB**, developed in the open under this organization.
 
-> **This is not an official project.** This organization is an independent community effort. It is not affiliated with,
-> endorsed by, or sponsored by the Apache Software Foundation, the Apache IoTDB project, or Timecho.
-> "Apache", "Apache IoTDB" and the IoTDB logo are trademarks of the Apache Software Foundation.
+> **Not an official project.** Engineers from [Timecho](https://timecho.com) contribute to this organization, but it is
+> an independent community effort: it is not an official Timecho product, and it is not affiliated with, endorsed by, or
+> sponsored by the Apache Software Foundation or the Apache IoTDB project. "Apache", "Apache IoTDB" and the IoTDB
+> logo are trademarks of the Apache Software Foundation.
 
 ## Connectors and ingestion
 
@@ -33,31 +36,49 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-data-browser](https://github.com/iotdb-ecosystem/iotdb-data-browser) | Desktop application for browsing IoTDB data, running SQL and inspecting results | Electron | Independent |
 | [iotdb-rest-dashboard](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard) | Dependency-free browser SQL console and CSV exporter for the IoTDB REST API | JavaScript | Independent |
 
-## What you need
+## Welcome: contributions and upstream adoption
 
-- Apache IoTDB 1.3 or 2.x, with the REST service enabled on the server (default port `18080`).
-- Each project documents its own minimum IoTDB version and data model (Tree or Table) in `## Compatibility`.
-- No project in this organization ships or redistributes Apache IoTDB itself.
+**Contributions are welcome.** Bug reports, documentation fixes, new integrations and new projects all start as an
+issue. Read [CONTRIBUTING.md](https://github.com/iotdb-ecosystem/.github/blob/main/CONTRIBUTING.md) first.
+
+**Upstream adoption is welcome.** Projects marked *Upstream candidate* are written to be owned by the project that owns
+the extension point — for example `apache/iotdb-extras`, a Pulsar connector catalog, or HiveMQ community extensions.
+If you maintain one of those projects, you do not need to reimplement anything: open an issue on the repository and we
+will transfer the repository, hand over maintainership, or co-maintain it under your rules.
 
 ## Status legend
 
-- **Upstream candidate** — written to be contributed to the project that owns the extension point (for example `apache/iotdb-extras`).
-- **Independent** — maintained here for the long term; please open issues on the project repository.
+- **Upstream candidate** — intended for adoption by the project that owns the extension point; maintained here until then.
+- **Independent** — maintained here for the long term.
 
-## Contributing
+## What you need
 
-Read [CONTRIBUTING.md](https://github.com/iotdb-ecosystem/.github/blob/main/CONTRIBUTING.md). Bug reports and feature
-requests are welcome on the individual repositories; proposing a new project is an issue on this repository.
-
-## 中文简介
-
-本组织是围绕 **Apache IoTDB** 的第三方开源集成集合：Kafka / Pulsar / Flink / HiveMQ 等写入通道，
-Python 与 Java 的客户端、ORM 与存储适配器，以及桌面与浏览器端的管理工具。
-
-本组织为独立社区项目，与 Apache 软件基金会、Apache IoTDB 项目及天谋科技（Timecho）**无隶属或背书关系**。
-每个仓库的 README 都写明了它支持哪一版 IoTDB、使用 Tree 还是 Table 模型，以及处于「上游候选」还是「独立维护」状态。
+- Apache IoTDB 1.3 or 2.x, with the REST service enabled on the server (default port `18080`).
+- Each project documents its minimum IoTDB version and data model (Tree or Table) in `## Compatibility`.
+- No project here ships or redistributes Apache IoTDB itself.
 
 ## License
 
-Each project keeps its own license; see the `LICENSE` file in the repository. Contributions are accepted under the
-license of the repository they target.
+Everything in this organization is [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0), including code that was
+originally published under another permissive license; in those cases the upstream copyright notice and license text
+are preserved in the repository's `NOTICE` file and `licenses/` directory. Contributions are accepted under Apache-2.0.
+
+---
+
+## 中文简介
+
+本组织是围绕 **Apache IoTDB** 的第三方开源集成集合：Kafka / Pulsar / Flink / HiveMQ 等写入通道，Python 与 Java 的
+客户端、ORM 与存储适配器，以及桌面端与浏览器端的管理工具。
+
+**欢迎贡献生态。** 问题反馈、文档修正、新的集成与新的项目都欢迎，先开 issue 讨论；流程见
+[CONTRIBUTING.md](https://github.com/iotdb-ecosystem/.github/blob/main/CONTRIBUTING.md)。
+
+**欢迎上游认领。** 标记为 *Upstream candidate* 的项目就是写给拥有对应扩展点的上游项目（例如 `apache/iotdb-extras`、
+Pulsar 连接器目录、HiveMQ 社区扩展）的。如果你维护其中某个项目，不必重新实现：在本仓库开一个 issue，我们可以把仓库
+转移给你、移交维护权，或按你们的规范共同维护。
+
+**定位。** 天谋科技（Timecho）的工程师参与建设本组织，但本组织是独立社区项目，**不是** Timecho 官方产品，
+也与 Apache 软件基金会及 Apache IoTDB 项目**无隶属、无背书、无赞助关系**。
+
+**许可。** 本组织所有代码均为 Apache-2.0；对源自其他宽松许可协议的代码，上游版权声明与许可文本保留在各自仓库的
+`NOTICE` 与 `licenses/` 目录中。

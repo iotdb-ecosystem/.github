@@ -8,15 +8,19 @@ the default community health files used by every project under [iotdb-ecosystem]
 - Bug fixes and documentation fixes for any project in the organization.
 - New integrations (sinks, sources, storage extensions, adapters, clients) that talk to a stable IoTDB interface.
 - Proposals for a new project. Open an issue on this repository first; do not create repositories directly.
+- **Upstream maintainers**: if you own a project that one of ours targets, you are welcome to adopt it. Open an issue
+  on the repository; we will transfer the repository, hand over maintainership, or co-maintain under your rules.
 
 ## Ground rules
 
-1. Do not describe a project here as official, endorsed, or sponsored by the Apache Software Foundation or Timecho.
-2. Document which IoTDB versions and which data model (Tree or Table) the code targets, and which protocol it uses.
+1. Do not describe a project here as official, endorsed, or sponsored by Timecho or the Apache Software Foundation.
+   Timecho engineers contribute, but nothing here is an official Timecho or ASF project.
+2. Document which IoTDB versions, which data model (Tree or Table) and which protocol the code targets.
 3. Add or update a test that runs without a live IoTDB server whenever the code allows it.
 4. Keep CI green. Every repository has exactly one workflow at `.github/workflows/ci.yml`.
-5. New code is Apache-2.0 unless the module is an extension for a host project that requires another license; in
-   that case the repository `LICENSE` file wins and the README must say so.
+5. License: Apache-2.0 everywhere. If you port code from another project, keep its copyright notice and license text
+   in `NOTICE` and `licenses/<SPDX>.txt`.
+6. Every repository ships a bilingual README: `README.md` (English) and `README_ZH.md` (Chinese), same section order.
 
 ## Making a change
 
@@ -35,8 +39,7 @@ test command you ran and its result.
 
 - Imperative subject line, at most 72 characters, for example `fix: handle empty REST result`.
 - One logical change per pull request. Keep refactors out of behaviour fixes.
-- No sign-off or CLA is required: by opening a pull request you agree to license your contribution under the
-  license of the repository you are changing.
+- No sign-off or CLA is required: by opening a pull request you agree to license your contribution under Apache-2.0.
 
 ## Reporting a security problem
 
