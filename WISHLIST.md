@@ -1,36 +1,74 @@
-# Wanted integrations
+# Integration status
 
-Projects that would make Apache IoTDB easier to adopt, taken from the ecosystem ledger (73 projects tracked, 18 with no
-IoTDB integration yet). Every row has a one-click issue link; read [CONTRIBUTING.md](CONTRIBUTING.md) before starting.
+Ledger (77 tracked projects in the ecosystem PLM) cross-checked against GitHub on 2026-12-03. Pull-request states below
+come from the GitHub API, not from the ledger copy, because three rows drifted.
 
-Ranking is by reach (stars) times feasibility (how well the project exposes an extension point), not by who asked.
+## 1. Pull requests open, not merged yet (12)
 
-## Tier 1 - an extension point already exists, no upstream negotiation needed
+The work is done; what is missing is review follow-up. Picking one of these up beats starting a new integration.
 
-| Project | What it is | Gap it fills | Ledger | Start |
-|---|---|---|---|---|
-| [DotNetNext/SqlSugar](https://github.com/DotNetNext/SqlSugar) | The most widely used .NET ORM | The organization has no .NET integration at all | P0, feasible | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+DotNetNext%2FSqlSugar) |
-| [Frangoteam/FUXA](https://github.com/Frangoteam/FUXA) | Node.js SCADA/HMI builder for industrial dashboards | No industrial SCADA path; complements the desktop browser | P0, feasible | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+Frangoteam%2FFUXA) |
-| [jetlinks/jetlinks-community](https://github.com/jetlinks/jetlinks-community) | Java IoT platform with a pluggable time-series storage layer | No IoT-platform backend in the org | P0, feasible | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+jetlinks%2Fjetlinks-community) |
-| [timestored/qstudio](https://github.com/timestored/qstudio) | Java GUI client for time-series SQL engines | Cheapest possible integration: JDBC only | P1, feasible | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+timestored%2Fqstudio) |
+| Project | Role | Pull request |
+|---|---|---|
+| [dgiot/dgiot](https://github.com/dgiot/dgiot) | IoT platform | https://github.com/dgiot/dgiot/pull/715 |
+| [dgiot/iotStudio](https://github.com/dgiot/iotStudio) | IoT platform | https://github.com/dgiot/iotStudio/pull/674 |
+| [DotNetNext/SqlSugar](https://github.com/DotNetNext/SqlSugar) | ORM | https://github.com/DotNetNext/SqlSugar/pull/1467 |
+| [Ellisata/iot-gateway](https://github.com/Ellisata/iot-gateway) | IoT platform | https://github.com/Ellisata/iot-gateway/pull/1 |
+| [Frangoteam/FUXA](https://github.com/Frangoteam/FUXA) | GUI | https://github.com/frangoteam/FUXA/pull/2781 |
+| [GuanceCloud/datakit](https://github.com/GuanceCloud/datakit) | observability | https://github.com/GuanceCloud/datakit/pull/39 |
+| [jetlinks/jetlinks-community](https://github.com/jetlinks/jetlinks-community) | IoT platform | https://github.com/jetlinks/jetlinks-community/pull/807 |
+| [sagoo-cloud/sagooiot](https://github.com/sagoo-cloud/sagooiot) | IoT platform | https://github.com/sagoo-cloud/sagooiot/pull/63 |
+| [springrain/zorm](https://github.com/springrain/zorm) | ORM | https://github.com/springrain/zorm/pull/4 |
+| [ThingsPanel/thingspanel-backend-community](https://github.com/ThingsPanel/thingspanel-backend-community) | IoT platform | https://github.com/ThingsPanel/thingspanel-backend-community/pull/286 |
+| [timestored/qstudio](https://github.com/timestored/qstudio) | GUI | https://github.com/timestored/qstudio/pull/218 |
+| [x-ream/sqli](https://github.com/x-ream/sqli) | ORM | https://github.com/x-ream/sqli/pull/64 |
 
-## Tier 2 - valuable, but the host project has to accept the design first
+## 2. Merged (15)
 
-| Project | What it is | Gap it fills | Ledger | Start |
-|---|---|---|---|---|
-| [dgiot/dgiot](https://github.com/dgiot/dgiot) | Device access platform with pluggable storage | IoT-platform backend, second option | P0, feasible | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+dgiot%2Fdgiot) |
-| [x-ream/sqli](https://github.com/x-ream/sqli) | Lightweight Java SQL/ORM layer | Second ORM provider beside iotdb-tree-orm | P1, feasible | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+x-ream%2Fsqli) |
-| [GuanceCloud/datakit](https://github.com/GuanceCloud/datakit) | Observability data collector | No observability integration in the org | P1, possible | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+GuanceCloud%2Fdatakit) |
-| [ThingsPanel/thingspanel-backend-community](https://github.com/ThingsPanel/thingspanel-backend-community) | Open IoT platform backend | Second IoT-platform backend | P1, possible | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+ThingsPanel%2Fthingspanel-backend-community) |
-| [alibaba/DataX](https://github.com/alibaba/DataX) | Offline bulk data synchronisation framework | Highest reach of the list (17k stars) | P1, possible - maintainers are inactive | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+alibaba%2FDataX) |
+| Project | Role | Pull request |
+|---|---|---|
+| [apache/hertzbeat](https://github.com/apache/hertzbeat) | observability | https://github.com/apache/hertzbeat/pull/372 |
+| [apache/seatunnel](https://github.com/apache/seatunnel) | data pipeline | https://github.com/apache/seatunnel/pull/2407 |
+| [apache/superset](https://github.com/apache/superset) | BI | https://github.com/apache/superset/pull/37590 |
+| [ccfos/nightingale](https://github.com/ccfos/nightingale) | observability | https://github.com/ccfos/nightingale/pull/3139 |
+| [datamllab/pyodds](https://github.com/datamllab/pyodds) | observability | https://github.com/datamllab/pyodds/pull/23 |
+| [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | GUI | https://github.com/dbeaver/dbeaver/pull/37310 |
+| [dotnetcore/FreeSql](https://github.com/dotnetcore/FreeSql) | ORM | https://github.com/dotnetcore/FreeSql/pull/2307 |
+| [influxdata/telegraf](https://github.com/influxdata/telegraf) | observability | https://github.com/influxdata/telegraf/pull/11557 |
+| [IoTSharp/IoTSharp](https://github.com/IoTSharp/IoTSharp) | IoT platform | https://github.com/IoTSharp/IoTSharp/pull/726 |
+| [KouShenhai/KCloud-Platform-IoT](https://github.com/KouShenhai/KCloud-Platform-IoT) | IoT platform | https://github.com/KouShenhai/KCloud-Platform-IoT/pull/7137 |
+| [lf-edge/ekuiper](https://github.com/lf-edge/ekuiper) | data pipeline | https://github.com/lf-edge/ekuiper/pull/4110 |
+| [apache/nifi](https://github.com/apache/nifi) | data pipeline | merged, PR not recorded in the ledger |
+| [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON) | ORM | merged, PR not recorded in the ledger |
+| [beecue/FastBee](https://github.com/beecue/FastBee) | IoT platform | merged, PR not recorded in the ledger |
+| [emqx/emqx](https://github.com/emqx/emqx) | messaging | merged, PR not recorded in the ledger |
 
-## Deliberately not on this list
+## 3. Closed without merging (1)
 
-- Projects whose maintainers are inactive and whose storage layer is not extensible: `zmops/zeus-iot`, `datamllab/pyodds`,
-  `springrain/zorm`, `Ellisata/iot-gateway`, `White-Bear1122/kafka2db`.
-- Projects that already integrate IoTDB. Those are tracked in the ledger, not here.
+| Project | Role | Pull request | What is needed |
+|---|---|---|---|
+| [alibaba/DataX](https://github.com/alibaba/DataX) | data pipeline | https://github.com/alibaba/DataX/pull/2372 | reopen or restart; the ledger still says open |
+
+## 4. Nothing attempted yet (4)
+
+No integration and no pull request. One-click issue per row.
+
+| Project | Role | Start |
+|---|---|---|
+| [kerwincui/wumei-smart](https://github.com/kerwincui/wumei-smart) | IoT platform | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+kerwincui%2Fwumei-smart) |
+| [NewLifeX/NewLife.XCode](https://github.com/NewLifeX/NewLife.XCode) | ORM | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+NewLifeX%2FNewLife.XCode) |
+| [White-Bear1122/kafka2db](https://github.com/White-Bear1122/kafka2db) | data pipeline | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+White-Bear1122%2Fkafka2db) |
+| [zmops/zeus-iot](https://github.com/zmops/zeus-iot) | IoT platform | [request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml&title=%5Bintegration%5D+zmops%2Fzeus-iot) |
+
+## 5. Ledger drift found while checking (3 rows)
+
+- `datamllab/pyodds` #23 is **merged**; the ledger still lists it as waiting to merge.
+- `alibaba/DataX` #2372 is **closed without merging**; the ledger lists it as open.
+- `springrain/zorm` #4 is **open** while the ledger row is still `not started`.
+
+## 6. Reference implementations (41) are not a task list
+
+Those projects embed a competing time-series database and are tracked as shape templates only.
 
 ## What already exists in this organization
 
-See the project index in [profile/README.md](profile/README.md) - 12 active repositories covering Kafka Connect, Flink,
-Pulsar, HiveMQ, JDBC ORM, a Python ORM, VeighNa, SeedLink, Node-RED, a desktop browser and a browser SQL console.
+Twelve active repositories; see the index in [profile/README.md](profile/README.md).

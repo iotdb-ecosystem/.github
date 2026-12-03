@@ -67,12 +67,13 @@ will transfer the repository, hand over maintainership, or co-maintain it under 
   Apache Software Foundation project.
 - **Superseded** — kept for existing users; the replacement is named in the row.
 
-## Wanted integrations
+## Integration status
 
-The projects we would most like to see integrated next - ranked by reach and by whether the host project already exposes
-an extension point, each with a one-click issue - live in [WISHLIST.md](https://github.com/iotdb-ecosystem/.github/blob/main/WISHLIST.md).
-If your project is on that list, or should be, open an [integration request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml).
-
+Where the ecosystem stands: [WISHLIST.md](https://github.com/iotdb-ecosystem/.github/blob/main/WISHLIST.md) tracks every
+integration we know about, checked against GitHub - pull requests open and waiting for review, merged and maintained,
+closed without merging, and the handful of projects nobody has attempted yet. Prefer picking up an open pull request over
+starting a thirteenth integration, and open an [integration request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml)
+if something is missing from that picture.
 ## What you need
 
 - Apache IoTDB 1.3 or 2.x, with the REST service enabled on the server (default port `18080`).
