@@ -18,7 +18,8 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [pulsar-io-iotdb-sink](https://github.com/iotdb-ecosystem/pulsar-io-iotdb-sink) | Apache Pulsar IO sink that maps JSON messages onto IoTDB Table TAG/FIELD columns | Kotlin | Upstream candidate |
 | [hivemq-iotdb-extension](https://github.com/iotdb-ecosystem/hivemq-iotdb-extension) | HiveMQ storage extension persisting inbound MQTT publishes to IoTDB over REST v2 | Java | Upstream candidate |
 | [hivemq-iotdb-jdsl-extension](https://github.com/iotdb-ecosystem/hivemq-iotdb-jdsl-extension) | HiveMQ extension that maps MQTT JSON payloads to IoTDB table records with configurable JDSL templates | Java | Upstream candidate |
-| [node-red-contrib-iotdb](https://github.com/iotdb-ecosystem/node-red-contrib-iotdb) | Node-RED nodes for running SQL against IoTDB through its REST API | JavaScript | Independent |
+| [node-red-node-iotdb](https://github.com/iotdb-ecosystem/node-red-node-iotdb) | Node-RED nodes with SQL operations and native Topic subscription for Apache IoTDB and TimechoDB | JavaScript | Timecho-maintained |
+| [node-red-contrib-iotdb](https://github.com/iotdb-ecosystem/node-red-contrib-iotdb) | Earlier REST-based Node-RED nodes, superseded by node-red-node-iotdb | JavaScript | Superseded |
 | [seedlink-iotdb-connector](https://github.com/iotdb-ecosystem/seedlink-iotdb-connector) | SeedLink seismic waveform reader (ObsPy) that writes timestamped measurements to IoTDB | Python | Independent |
 
 ## Clients, ORM and storage adapters
@@ -62,6 +63,9 @@ will transfer the repository, hand over maintainership, or co-maintain it under 
 
 - **Upstream candidate** — intended for adoption by the project that owns the extension point; maintained here until then.
 - **Independent** — maintained here for the long term.
+- **Timecho-maintained** — the npm package is published under the `@timecho` scope by Timecho engineers; it is not an
+  Apache Software Foundation project.
+- **Superseded** — kept for existing users; the replacement is named in the row.
 
 ## What you need
 
