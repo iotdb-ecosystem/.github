@@ -1,0 +1,76 @@
+name: Integration request
+description: Ask for a new ecosystem integration, or offer to build one
+title: "[integration] <target project>"
+labels: ["integration request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing an integration. One issue per target project, please.
+        想让我们支持某个生态？一个 issue 只写一个目标项目，填得越具体越容易被接。
+  - type: input
+    id: project
+    attributes:
+      label: Target project 目标项目
+      description: Repository URL or home page of the project that should gain IoTDB support
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Role 生态角色
+      description: Where does it sit in a data stack?
+      options:
+        - Data pipeline / ETL 数据管道
+        - Message queue / streaming 消息与流
+        - IoT platform 物联网平台
+        - BI / analytics BI 与分析
+        - GUI / dashboard 可视化工具
+        - ORM / client library ORM 与客户端
+        - Observability 可观测
+        - Other 其他
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What should a user be able to do? 使用场景
+      description: The concrete workflow this integration unlocks, not a feature list
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Reference implementation 参考实现
+      description: How the same project already integrates another time-series database, if it does (PR, file path, docs link)
+  - type: dropdown
+    id: model
+    attributes:
+      label: Data model 数据模型
+      description: Which IoTDB data model fits this integration?
+      options:
+        - Tree model
+        - Table model
+        - Either 都可以
+    validations:
+      required: true
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Can you contribute? 你能参与实现吗
+      options:
+        - Yes, I can open the pull request
+        - Yes, with guidance from a maintainer
+        - No, I am only requesting this
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched the open and closed issues for this project
+          required: true
+        - label: This is not a security report (see SECURITY.md)
+          required: true

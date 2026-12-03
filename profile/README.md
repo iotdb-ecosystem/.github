@@ -36,6 +36,18 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-data-browser](https://github.com/iotdb-ecosystem/iotdb-data-browser) | Desktop application for browsing IoTDB data, running SQL and inspecting results | Electron | Independent |
 | [iotdb-rest-dashboard](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard) | Dependency-free browser SQL console and CSV exporter for the IoTDB REST API | JavaScript | Independent |
 
+## Request an integration
+
+Missing an integration? Open an **integration request** on this repository:
+
+[![Integration request](https://img.shields.io/badge/new-integration%20request-blue)](/issues/new?template=integration_request.yml)
+
+One issue per target project. Say what a user should be able to do, how that project already integrates another
+time-series database if it does (a PR or file path is the most useful thing you can give us), which data model fits,
+and whether you can contribute. A request that comes with a reference implementation or a volunteer moves first.
+
+Open-ended questions, show-and-tell and design discussion belong in [Discussions](/discussions).
+
 ## Welcome: contributions and upstream adoption
 
 **Contributions are welcome.** Bug reports, documentation fixes, new integrations and new projects all start as an
@@ -66,6 +78,11 @@ are preserved in the repository's `NOTICE` file and `licenses/` directory. Contr
 ---
 
 ## 中文简介
+
+**欢迎提生态需求。** 想要某个项目支持 IoTDB？在 [这里提 integration request]
+(https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml)：
+一个 issue 一个目标项目，写清使用场景、该项目已有的时序库集成（PR 或文件路径最有说服力）、适合 Tree 还是 Table 模型，
+以及你能不能参与实现。
 
 本组织是围绕 **Apache IoTDB** 的第三方开源集成集合：Kafka / Pulsar / Flink / HiveMQ 等写入通道，Python 与 Java 的
 客户端、ORM 与存储适配器，以及桌面端与浏览器端的管理工具。

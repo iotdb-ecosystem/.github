@@ -8,6 +8,8 @@ the default community health files used by every project under [iotdb-ecosystem]
 - Bug fixes and documentation fixes for any project in the organization.
 - New integrations (sinks, sources, storage extensions, adapters, clients) that talk to a stable IoTDB interface.
 - Proposals for a new project. Open an issue on this repository first; do not create repositories directly.
+- **Integration requests**: use the [Integration request form](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml)
+  - one issue per target project, with the use case, a reference implementation and the data model that fits.
 - **Upstream maintainers**: if you own a project that one of ours targets, you are welcome to adopt it. Open an issue
   on the repository; we will transfer the repository, hand over maintainership, or co-maintain under your rules.
 
