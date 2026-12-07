@@ -1,0 +1,22 @@
+name: Consistency
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 4 * * 1'   # weekly, catches repositories added or deleted outside this repo
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check profile index against the organization
+        run: python3 scripts/check-consistency.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

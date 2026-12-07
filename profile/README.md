@@ -44,33 +44,17 @@ already covers your case, use it instead of a project from this organization.
 
 | Official component | What it does |
 |---|---|
-| Flink, Flink SQL, Flink TsFile connectors | Read and write IoTDB from Flink DataStream and Flink SQL, or stream TsFile directly |
-| Spark connectors and Spark TsFile | Spark SQL access to the tree and table models, plus direct TsFile access |
-| Hadoop, Hive and Zeppelin | Batch access from the Hadoop stack and notebook-style querying |
-| Grafana connector and plugin | Dashboards over the REST API |
-| MyBatis generator and support | Generate MyBatis access code for regular timeseries tables |
-| Spring Boot starter | Auto-configuration for Spring applications |
-| IoTDB Operator and Helm charts | Run and manage IoTDB on Kubernetes |
-| IoTDB Collector | Data collection framework |
-| Metric scrape | Standalone Prometheus text exposition scraper for the table model |
-| ThingsBoard storage adapter | ThingsBoard persistence on the table model |
-| Examples (Kafka, Pulsar, RabbitMQ, RocketMQ, Flink, Hadoop, Spark table, MyBatis) | Sample-level integrations — there is no reusable IoTDB-side connector for these yet |
-
-### Where this organization complements it
-
-| Capability | Official `apache/iotdb-extras` | This organization |
-|---|---|---|
-| Kafka Connect sink | example only (`examples/kafka`) | [iotdb-kafka-connect](https://github.com/iotdb-ecosystem/iotdb-kafka-connect) |
-| Streaming Kafka to IoTDB through Flink | Flink connector exists, Kafka side is an example | [kafka-flink-iotdb-sink](https://github.com/iotdb-ecosystem/kafka-flink-iotdb-sink) |
-| Pulsar IO sink | example only (`examples/pulsar`) | [pulsar-io-iotdb-sink](https://github.com/iotdb-ecosystem/pulsar-io-iotdb-sink) |
-| MQTT broker storage extension | — | [hivemq-iotdb-extension](https://github.com/iotdb-ecosystem/hivemq-iotdb-extension), [hivemq-iotdb-jdsl-extension](https://github.com/iotdb-ecosystem/hivemq-iotdb-jdsl-extension) |
-| Node-RED nodes | — | [node-red-node-iotdb](https://github.com/iotdb-ecosystem/node-red-node-iotdb) |
-| JDBC ORM for the tree model | MyBatis tooling targets regular SQL tables | [iotdb-tree-orm](https://github.com/iotdb-ecosystem/iotdb-tree-orm) |
-| Python ORM | — | [crown-iotdb-client](https://github.com/iotdb-ecosystem/crown-iotdb-client) |
-| VeighNa (quant trading) storage | — | [vnpy-iotdb-storage](https://github.com/iotdb-ecosystem/vnpy-iotdb-storage) |
-| Seismic SeedLink ingestion | — | [seedlink-iotdb-connector](https://github.com/iotdb-ecosystem/seedlink-iotdb-connector) |
-| Desktop data browser | — | [iotdb-data-browser](https://github.com/iotdb-ecosystem/iotdb-data-browser) |
-| Browser SQL console | — | [iotdb-rest-dashboard](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard) |
+| [Flink](https://github.com/apache/iotdb-extras/tree/master/connectors/flink-iotdb-connector), [Flink SQL](https://github.com/apache/iotdb-extras/tree/master/connectors/flink-sql-iotdb-connector), [Flink TsFile](https://github.com/apache/iotdb-extras/tree/master/connectors/flink-tsfile-connector) | Read and write IoTDB from Flink DataStream and Flink SQL, or stream TsFile directly |
+| [Spark](https://github.com/apache/iotdb-extras/tree/master/connectors/spark-iotdb-connector), [Spark table](https://github.com/apache/iotdb-extras/tree/master/connectors/spark-iotdb-table-connector), [Spark TsFile](https://github.com/apache/iotdb-extras/tree/master/connectors/spark-tsfile) | Spark SQL access to the tree and table models, plus direct TsFile access |
+| [Hadoop](https://github.com/apache/iotdb-extras/tree/master/connectors/hadoop), [Hive](https://github.com/apache/iotdb-extras/tree/master/connectors/hive-connector), [Zeppelin](https://github.com/apache/iotdb-extras/tree/master/connectors/zeppelin-interpreter) | Batch access from the Hadoop stack and notebook-style querying |
+| [Grafana connector](https://github.com/apache/iotdb-extras/tree/master/connectors/grafana-connector), [Grafana plugin](https://github.com/apache/iotdb-extras/tree/master/connectors/grafana-plugin) | Dashboards over the REST API |
+| [MyBatis generator](https://github.com/apache/iotdb-extras/tree/master/mybatis-generator), [MyBatis support](https://github.com/apache/iotdb-extras/tree/master/mybatis-support) | Generate MyBatis access code for regular timeseries tables |
+| [Spring Boot starter](https://github.com/apache/iotdb-extras/tree/master/iotdb-spring-boot-starter) | Auto-configuration for Spring applications |
+| [IoTDB Operator](https://github.com/apache/iotdb-extras/tree/master/iotdb-operator), [Helm charts](https://github.com/apache/iotdb-extras/tree/master/helm) | Run and manage IoTDB on Kubernetes |
+| [IoTDB Collector](https://github.com/apache/iotdb-extras/tree/master/iotdb-collector) | Data collection framework |
+| [Metric scrape](https://github.com/apache/iotdb-extras/tree/master/metric-scrape) | Standalone Prometheus text exposition scraper for the table model |
+| [ThingsBoard storage adapter](https://github.com/apache/iotdb-extras/tree/master/iotdb-thingsboard-table) | ThingsBoard persistence on the table model |
+| [Examples](https://github.com/apache/iotdb-extras/tree/master/examples) (Kafka, Pulsar, RabbitMQ, RocketMQ, Flink, Hadoop, Spark table, MyBatis) | Sample-level integrations — there is no reusable IoTDB-side connector for these yet |
 ## Request an integration
 
 Missing an integration? Open an **integration request** on this repository:
