@@ -69,6 +69,13 @@ No integration and no pull request. One-click issue per row.
 
 Those projects embed a competing time-series database and are tracked as shape templates only.
 
+## Official components first
+
+The Apache IoTDB project maintains its own connectors and tools in
+[apache/iotdb-extras](https://github.com/apache/iotdb-extras) (Flink, Spark, Hadoop, Hive, Zeppelin, Grafana,
+MyBatis, Spring Boot, Kubernetes, ThingsBoard). When an official component covers the case, it wins over anything
+tracked here. The side-by-side view is in [profile/README.md](profile/README.md#official-ecosystem).
+
 ## What already exists in this organization
 
 Twelve active repositories; see the index in [profile/README.md](profile/README.md).

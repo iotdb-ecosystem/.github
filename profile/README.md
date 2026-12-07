@@ -37,6 +37,41 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-data-browser](https://github.com/iotdb-ecosystem/iotdb-data-browser) | Desktop application for browsing IoTDB data, running SQL and inspecting results | Electron | Independent |
 | [iotdb-rest-dashboard](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard) | Dependency-free browser SQL console and CSV exporter for the IoTDB REST API | JavaScript | Independent |
 
+## Official ecosystem
+
+The Apache IoTDB project ships its own connectors and tools in
+[apache/iotdb-extras](https://github.com/apache/iotdb-extras). **Check there first** — when an official component
+already covers your case, use it instead of a project from this organization.
+
+| Official component | What it does |
+|---|---|
+| Flink, Flink SQL, Flink TsFile connectors | Read and write IoTDB from Flink DataStream and Flink SQL, or stream TsFile directly |
+| Spark connectors and Spark TsFile | Spark SQL access to the tree and table models, plus direct TsFile access |
+| Hadoop, Hive and Zeppelin | Batch access from the Hadoop stack and notebook-style querying |
+| Grafana connector and plugin | Dashboards over the REST API |
+| MyBatis generator and support | Generate MyBatis access code for regular timeseries tables |
+| Spring Boot starter | Auto-configuration for Spring applications |
+| IoTDB Operator and Helm charts | Run and manage IoTDB on Kubernetes |
+| IoTDB Collector | Data collection framework |
+| Metric scrape | Standalone Prometheus text exposition scraper for the table model |
+| ThingsBoard storage adapter | ThingsBoard persistence on the table model |
+| Examples (Kafka, Pulsar, RabbitMQ, RocketMQ, Flink, Hadoop, Spark table, MyBatis) | Sample-level integrations — there is no reusable IoTDB-side connector for these yet |
+
+### Where this organization complements it
+
+| Capability | Official `apache/iotdb-extras` | This organization |
+|---|---|---|
+| Kafka Connect sink | example only (`examples/kafka`) | [iotdb-kafka-connect](https://github.com/iotdb-ecosystem/iotdb-kafka-connect) |
+| Streaming Kafka to IoTDB through Flink | Flink connector exists, Kafka side is an example | [kafka-flink-iotdb-sink](https://github.com/iotdb-ecosystem/kafka-flink-iotdb-sink) |
+| Pulsar IO sink | example only (`examples/pulsar`) | [pulsar-io-iotdb-sink](https://github.com/iotdb-ecosystem/pulsar-io-iotdb-sink) |
+| MQTT broker storage extension | — | [hivemq-iotdb-extension](https://github.com/iotdb-ecosystem/hivemq-iotdb-extension), [hivemq-iotdb-jdsl-extension](https://github.com/iotdb-ecosystem/hivemq-iotdb-jdsl-extension) |
+| Node-RED nodes | — | [node-red-node-iotdb](https://github.com/iotdb-ecosystem/node-red-node-iotdb) |
+| JDBC ORM for the tree model | MyBatis tooling targets regular SQL tables | [iotdb-tree-orm](https://github.com/iotdb-ecosystem/iotdb-tree-orm) |
+| Python ORM | — | [crown-iotdb-client](https://github.com/iotdb-ecosystem/crown-iotdb-client) |
+| VeighNa (quant trading) storage | — | [vnpy-iotdb-storage](https://github.com/iotdb-ecosystem/vnpy-iotdb-storage) |
+| Seismic SeedLink ingestion | — | [seedlink-iotdb-connector](https://github.com/iotdb-ecosystem/seedlink-iotdb-connector) |
+| Desktop data browser | — | [iotdb-data-browser](https://github.com/iotdb-ecosystem/iotdb-data-browser) |
+| Browser SQL console | — | [iotdb-rest-dashboard](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard) |
 ## Request an integration
 
 Missing an integration? Open an **integration request** on this repository:
@@ -90,6 +125,11 @@ are preserved in the repository's `NOTICE` file and `licenses/` directory. Contr
 
 ## 中文简介
 
+**官方生态先行。** Apache IoTDB 主项目的连接器与工具都在
+[apache/iotdb-extras](https://github.com/apache/iotdb-extras)：Flink / Spark / Hadoop / Hive / Zeppelin、Grafana、
+MyBatis、Spring Boot Starter、Kubernetes Operator 与 Helm、IoTDB Collector、Metric scrape、ThingsBoard 适配器。
+如果官方组件已覆盖你的场景，请优先用官方实现；本组织补的是官方尚未覆盖的部分：MQTT 存储扩展、Node-RED、Python ORM、
+量化与地震等垂直接入，以及桌面端与浏览器端工具。
 **欢迎提生态需求。** 想要某个项目支持 IoTDB？在 [这里提 integration request]
 (https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml)：
 一个 issue 一个目标项目，写清使用场景、该项目已有的时序库集成（PR 或文件路径最有说服力）、适合 Tree 还是 Table 模型，
