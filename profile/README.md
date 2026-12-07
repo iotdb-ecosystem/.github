@@ -55,6 +55,18 @@ already covers your case, use it instead of a project from this organization.
 | [Metric scrape](https://github.com/apache/iotdb-extras/tree/master/metric-scrape) | Standalone Prometheus text exposition scraper for the table model |
 | [ThingsBoard storage adapter](https://github.com/apache/iotdb-extras/tree/master/iotdb-thingsboard-table) | ThingsBoard persistence on the table model |
 | [Examples](https://github.com/apache/iotdb-extras/tree/master/examples) (Kafka, Pulsar, RabbitMQ, RocketMQ, Flink, Hadoop, Spark table, MyBatis) | Sample-level integrations — there is no reusable IoTDB-side connector for these yet |
+
+## Other projects with IoTDB support
+
+Projects maintained outside this organization that added IoTDB support themselves. Listed for discovery only: nothing
+here is tested, endorsed or maintained by us, and each project keeps its own support policy and release cadence. We
+list a project once it ships a checkable artifact — a release note, a code path or a merged pull request. Any project
+listed here can ask to be removed and we will take the row down.
+
+| Project | What it covers | Evidence |
+|---|---|---|
+| [CloudDM](https://github.com/ClouGence/open-cdm) (ClouGence) | Web-based database management console; IoTDB 1.3.x Tree and 2.x Tree/Table data sources | Data source plugin under `backend/clouddm-plugins/clouddm-sql/sql-iotdb/`, added in 4.7.0 ([PR #450](https://github.com/ClouGence/open-cdm/pull/450)) |
+
 ## Request an integration
 
 Missing an integration? Open an **integration request** on this repository:
@@ -84,13 +96,6 @@ will transfer the repository, hand over maintainership, or co-maintain it under 
 - **Timecho-maintained** — the npm package is published under the `@timecho` scope by Timecho engineers; it is not an
   Apache Software Foundation project.
 
-## Integration status
-
-Where the ecosystem stands: [WISHLIST.md](https://github.com/iotdb-ecosystem/.github/blob/main/WISHLIST.md) tracks every
-integration we know about, checked against GitHub - pull requests open and waiting for review, merged and maintained,
-closed without merging, and the handful of projects nobody has attempted yet. Prefer picking up an open pull request over
-starting a thirteenth integration, and open an [integration request](https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml)
-if something is missing from that picture.
 ## What you need
 
 - Apache IoTDB 1.3 or 2.x, with the REST service enabled on the server (default port `18080`).
@@ -112,6 +117,11 @@ are preserved in the repository's `NOTICE` file and `licenses/` directory. Contr
 MyBatis、Spring Boot Starter、Kubernetes Operator 与 Helm、IoTDB Collector、Metric scrape、ThingsBoard 适配器。
 如果官方组件已覆盖你的场景，请优先用官方实现；本组织补的是官方尚未覆盖的部分：MQTT 存储扩展、Node-RED、Python ORM、
 量化与地震等垂直接入，以及桌面端与浏览器端工具。
+
+**其他项目。** 本组织之外、自己做了 IoTDB 支持的项目也会列在首页，仅作索引：我们不做测试、不做背书、也不维护，
+各自的支持策略与发版节奏由项目自己定。只要有一个可核查的凭据（发版说明、代码路径或已合入的 PR）就会收录；任何被收录
+的项目如果认为不应出现在这里，联系我们即下线。
+
 **欢迎提生态需求。** 想要某个项目支持 IoTDB？在 [这里提 integration request]
 (https://github.com/iotdb-ecosystem/.github/issues/new?template=integration_request.yml)：
 一个 issue 一个目标项目，写清使用场景、该项目已有的时序库集成（PR 或文件路径最有说服力）、适合 Tree 还是 Table 模型，

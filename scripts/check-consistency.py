@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that the organization profile and status board match reality.
+"""Check that the organization profile matches reality.
 
 Fails when:
   * a github.com/<org>/<repo> link points at a repository that does not exist;
@@ -18,7 +18,7 @@ import urllib.request
 ORG = os.environ.get('ORG', 'iotdb-ecosystem')
 TOKEN = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN') or ''
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOCS = ['profile/README.md', 'WISHLIST.md']
+DOCS = ['profile/README.md']
 
 ORG_LINK = re.compile(r'https://github\.com/%s/([A-Za-z0-9_.-]+)' % re.escape(ORG))
 MD_LINK = re.compile(r'\]\(([^)\s]+)\)')
