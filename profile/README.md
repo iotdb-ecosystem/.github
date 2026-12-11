@@ -14,12 +14,14 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | Project | What it does | Stack | Status |
 |---|---|---|---|
 | [iotdb-kafka-connect](https://github.com/iotdb-ecosystem/iotdb-kafka-connect) | Kafka Connect sink that writes record batches to IoTDB through the Table REST v1 `insertTablet` endpoint | Java | Upstream candidate |
-| [kafka-flink-iotdb-sink](https://github.com/iotdb-ecosystem/kafka-flink-iotdb-sink) | Flink job that consumes JSON events from Kafka and writes measurements through the Tree REST API | Java | Upstream candidate |
 | [pulsar-io-iotdb-sink](https://github.com/iotdb-ecosystem/pulsar-io-iotdb-sink) | Apache Pulsar IO sink that maps JSON messages onto IoTDB Table TAG/FIELD columns | Kotlin | Upstream candidate |
 | [hivemq-iotdb-extension](https://github.com/iotdb-ecosystem/hivemq-iotdb-extension) | HiveMQ storage extension persisting inbound MQTT publishes to IoTDB over REST v2 | Java | Upstream candidate |
 | [hivemq-iotdb-jdsl-extension](https://github.com/iotdb-ecosystem/hivemq-iotdb-jdsl-extension) | HiveMQ extension that maps MQTT JSON payloads to IoTDB table records with configurable JDSL templates | Java | Upstream candidate |
 | [node-red-node-iotdb](https://github.com/iotdb-ecosystem/node-red-node-iotdb) | Node-RED nodes with SQL operations and native Topic subscription for Apache IoTDB and TimechoDB | JavaScript | Timecho-maintained |
 | [seedlink-iotdb-connector](https://github.com/iotdb-ecosystem/seedlink-iotdb-connector) | SeedLink seismic waveform reader (ObsPy) that writes timestamped measurements to IoTDB | Python | Independent |
+| [iotdb-dgiot-channel](https://github.com/iotdb-ecosystem/iotdb-dgiot-channel) | dgiot platform channel that writes device data to IoTDB over REST, with tree and table models | Erlang | Independent |
+| [iotdb-rsyslog-output](https://github.com/iotdb-ecosystem/iotdb-rsyslog-output) | rsyslog output module (omiotdb) that ships log records into IoTDB table databases | C | Independent |
+| [iotdb-tsarchive-sink](https://github.com/iotdb-ecosystem/iotdb-tsarchive-sink) | Waveform archive sink that stores miniSEED/SeedLink archives in IoTDB | C | Independent |
 
 ## Clients, ORM and storage adapters
 
@@ -28,6 +30,16 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-tree-orm](https://github.com/iotdb-ecosystem/iotdb-tree-orm) | JDBC ORM provider for the IoTDB Tree model, with Spring Boot auto-configuration | Java | Upstream candidate |
 | [crown-iotdb-client](https://github.com/iotdb-ecosystem/crown-iotdb-client) | ORM-style Python client for IoTDB REST v2 over the Tree model | Python | Independent |
 | [vnpy-iotdb-storage](https://github.com/iotdb-ecosystem/vnpy-iotdb-storage) | VeighNa (vn.py) database adapter that stores bar and tick history in IoTDB | Python | Independent |
+| [iotdb-go-driver](https://github.com/iotdb-ecosystem/iotdb-go-driver) | Go `database/sql` driver for the IoTDB REST API, tree and table dialects, standard library only | Go | Independent |
+| [iotdb-gorm](https://github.com/iotdb-ecosystem/iotdb-gorm) | GORM dialector for IoTDB with tree and table support | Go | Upstream candidate |
+| [iotdb-jdbc-helper](https://github.com/iotdb-ecosystem/iotdb-jdbc-helper) | Java 17 library that builds model-specific JDBC statements for the TREE and TABLE dialects | Java | Upstream candidate |
+| [iotdb-spring-jdbc-starter](https://github.com/iotdb-ecosystem/iotdb-spring-jdbc-starter) | Spring Boot 3 starter that auto-configures a dedicated IoTDB `DataSource` and `JdbcTemplate` | Java | Upstream candidate |
+| [iotdb-nestjs-module](https://github.com/iotdb-ecosystem/iotdb-nestjs-module) | NestJS module exposing independent Table and Tree IoTDB REST services: SQL, non-query statements, tablet writes | TypeScript | Independent |
+| [iotdb-php-client](https://github.com/iotdb-ecosystem/iotdb-php-client) | Typed PHP client for the hierarchical and table REST models | PHP | Independent |
+| [iotdb-pyodds-client](https://github.com/iotdb-ecosystem/iotdb-pyodds-client) | Dependency-free Python REST client and model-facing batch adapter | Python | Independent |
+| [iotdb-yii2-provider](https://github.com/iotdb-ecosystem/iotdb-yii2-provider) | Yii2 database provider so Yii2 applications can use IoTDB as a backend | PHP | Independent |
+| [iotsharp-timeseries-provider](https://github.com/iotdb-ecosystem/iotsharp-timeseries-provider) | ADO.NET provider for the tree and table models over REST, no native client required | C# | Upstream candidate |
+| [iotdb-sentinel-metrics](https://github.com/iotdb-ecosystem/iotdb-sentinel-metrics) | Sentinel Dashboard metrics storage adapter for IoTDB, tree and table models | Java | Independent |
 
 ## Tools and user interfaces
 
@@ -35,6 +47,22 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 |---|---|---|---|
 | [iotdb-data-browser](https://github.com/iotdb-ecosystem/iotdb-data-browser) | Desktop application for browsing IoTDB data, running SQL and inspecting results | Electron | Independent |
 | [iotdb-rest-dashboard](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard) | Dependency-free browser SQL console and CSV exporter for the IoTDB REST API | JavaScript | Independent |
+
+
+## Archived
+
+These repositories are read-only snapshots kept for reference. Use the replacement named in the last column.
+
+| Repository | Replaced by |
+|---|---|
+| [iotdb-spark-jdbc](https://github.com/iotdb-ecosystem/iotdb-spark-jdbc) | Superseded by the Spark connectors in [apache/iotdb-extras](https://github.com/apache/iotdb-extras/tree/main/connectors) |
+| [iotdb-spark-connector](https://github.com/iotdb-ecosystem/iotdb-spark-connector) | Superseded by the Spark connectors in [apache/iotdb-extras](https://github.com/apache/iotdb-extras/tree/main/connectors) |
+| [kafka-flink-iotdb-sink](https://github.com/iotdb-ecosystem/kafka-flink-iotdb-sink) | Flink sink covered by [apache/iotdb-extras flink-iotdb-connector](https://github.com/apache/iotdb-extras/tree/main/connectors/flink-iotdb-connector) |
+| [iotdb-genie-browser](https://github.com/iotdb-ecosystem/iotdb-genie-browser) | Consolidated into iotdb-data-browser and iotdb-rest-dashboard |
+| [iotdb-gui-console](https://github.com/iotdb-ecosystem/iotdb-gui-console) | Consolidated into iotdb-data-browser and iotdb-rest-dashboard |
+| [iotdb-studio-client](https://github.com/iotdb-ecosystem/iotdb-studio-client) | Consolidated into iotdb-data-browser and iotdb-rest-dashboard |
+| [iotdb-php-pdo](https://github.com/iotdb-ecosystem/iotdb-php-pdo) | Superseded by iotdb-php-client |
+| [iotdb-rest-php](https://github.com/iotdb-ecosystem/iotdb-rest-php) | Superseded by iotdb-php-client |
 
 ## Official ecosystem
 
