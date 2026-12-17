@@ -22,6 +22,7 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-dgiot-channel](https://github.com/iotdb-ecosystem/iotdb-dgiot-channel) | dgiot platform channel that writes device data to IoTDB over REST, with tree and table models | Erlang | Independent |
 | [iotdb-rsyslog-output](https://github.com/iotdb-ecosystem/iotdb-rsyslog-output) | rsyslog output module (omiotdb) that ships log records into IoTDB table databases | C | Independent |
 | [iotdb-tsarchive-sink](https://github.com/iotdb-ecosystem/iotdb-tsarchive-sink) | Waveform archive sink that stores miniSEED/SeedLink archives in IoTDB | C | Independent |
+| [tapdata-connectors-iotdb-connector](https://github.com/iotdb-ecosystem/tapdata-connectors-iotdb-connector) | TapData Connectors sink that writes insert events to IoTDB 2.0 Table model tables over JDBC (millisecond precision only) | Java | Independent |
 
 ## Clients, ORM and storage adapters
 
@@ -40,6 +41,7 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-yii2-provider](https://github.com/iotdb-ecosystem/iotdb-yii2-provider) | Yii2 database provider so Yii2 applications can use IoTDB as a backend | PHP | Independent |
 | [iotsharp-timeseries-provider](https://github.com/iotdb-ecosystem/iotsharp-timeseries-provider) | ADO.NET provider for the tree and table models over REST, no native client required | C# | Upstream candidate |
 | [iotdb-sentinel-metrics](https://github.com/iotdb-ecosystem/iotdb-sentinel-metrics) | Sentinel Dashboard metrics storage adapter for IoTDB, tree and table models | Java | Independent |
+| [xbatis-tdengine-iotdb-adapter](https://github.com/iotdb-ecosystem/xbatis-tdengine-iotdb-adapter) | Xbatis extension for the IoTDB 2.0 Table model: DDL generation, JDBC URL parsing and MyBatis prepared-query workaround | Java | Independent |
 
 ## Tools and user interfaces
 
@@ -55,8 +57,6 @@ These repositories are read-only snapshots kept for reference. Use the replaceme
 
 | Repository | Replaced by |
 |---|---|
-| [iotdb-spark-jdbc](https://github.com/iotdb-ecosystem/iotdb-spark-jdbc) | Superseded by the Spark connectors in [apache/iotdb-extras](https://github.com/apache/iotdb-extras/tree/main/connectors) |
-| [iotdb-spark-connector](https://github.com/iotdb-ecosystem/iotdb-spark-connector) | Superseded by the Spark connectors in [apache/iotdb-extras](https://github.com/apache/iotdb-extras/tree/main/connectors) |
 | [kafka-flink-iotdb-sink](https://github.com/iotdb-ecosystem/kafka-flink-iotdb-sink) | Flink sink covered by [apache/iotdb-extras flink-iotdb-connector](https://github.com/apache/iotdb-extras/tree/main/connectors/flink-iotdb-connector) |
 | [iotdb-genie-browser](https://github.com/iotdb-ecosystem/iotdb-genie-browser) | Consolidated into iotdb-data-browser and iotdb-rest-dashboard |
 | [iotdb-gui-console](https://github.com/iotdb-ecosystem/iotdb-gui-console) | Consolidated into iotdb-data-browser and iotdb-rest-dashboard |
@@ -94,6 +94,7 @@ listed here can ask to be removed and we will take the row down.
 | Project | What it covers | Evidence |
 |---|---|---|
 | [CloudDM](https://github.com/ClouGence/open-cdm) (ClouGence) | Web-based database management console; IoTDB 1.3.x Tree and 2.x Tree/Table data sources | Data source plugin under `backend/clouddm-plugins/clouddm-sql/sql-iotdb/`, added in 4.7.0 ([PR #450](https://github.com/ClouGence/open-cdm/pull/450)) |
+| [dream-orm](https://github.com/dream-orm/dream-orm) (dream-orm) | dream-orm is a translation based orm framework | [PR](https://github.com/dream-orm/dream-orm/pull/7) |
 
 ## Request an integration
 
