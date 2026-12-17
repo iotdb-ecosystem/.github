@@ -41,7 +41,7 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-yii2-provider](https://github.com/iotdb-ecosystem/iotdb-yii2-provider) | Yii2 database provider so Yii2 applications can use IoTDB as a backend | PHP | Independent |
 | [iotsharp-timeseries-provider](https://github.com/iotdb-ecosystem/iotsharp-timeseries-provider) | ADO.NET provider for the tree and table models over REST, no native client required | C# | Upstream candidate |
 | [iotdb-sentinel-metrics](https://github.com/iotdb-ecosystem/iotdb-sentinel-metrics) | Sentinel Dashboard metrics storage adapter for IoTDB, tree and table models | Java | Independent |
-| [xbatis-tdengine-iotdb-adapter](https://github.com/iotdb-ecosystem/xbatis-tdengine-iotdb-adapter) | Xbatis extension for the IoTDB 2.0 Table model: DDL generation, JDBC URL parsing and MyBatis prepared-query workaround | Java | Independent |
+| [xbatis-iotdb](https://github.com/iotdb-ecosystem/xbatis-iotdb) | Xbatis extension for the IoTDB 2.0 Table model: DDL generation, JDBC URL parsing and MyBatis prepared-query workaround | Java | Independent |
 
 ## Tools and user interfaces
 
