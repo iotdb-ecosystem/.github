@@ -94,6 +94,7 @@ listed here can ask to be removed and we will take the row down.
 | Project | What it covers | Evidence |
 |---|---|---|
 | [CloudDM](https://github.com/ClouGence/open-cdm) (ClouGence) | Web-based database management console; IoTDB 1.3.x Tree and 2.x Tree/Table data sources | Data source plugin under `backend/clouddm-plugins/clouddm-sql/sql-iotdb/`, added in 4.7.0 ([PR #450](https://github.com/ClouGence/open-cdm/pull/450)) |
+| [dream-orm](https://github.com/dream-orm/dream-orm) (dream-orm) | dream-orm is a translation based orm framework | [PR](https://github.com/dream-orm/dream-orm/pull/7) |
 
 ## Request an integration
 
