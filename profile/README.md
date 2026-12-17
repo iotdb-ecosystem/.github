@@ -22,7 +22,7 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-dgiot-channel](https://github.com/iotdb-ecosystem/iotdb-dgiot-channel) | dgiot platform channel that writes device data to IoTDB over REST, with tree and table models | Erlang | Independent |
 | [iotdb-rsyslog-output](https://github.com/iotdb-ecosystem/iotdb-rsyslog-output) | rsyslog output module (omiotdb) that ships log records into IoTDB table databases | C | Independent |
 | [iotdb-tsarchive-sink](https://github.com/iotdb-ecosystem/iotdb-tsarchive-sink) | Waveform archive sink that stores miniSEED/SeedLink archives in IoTDB | C | Independent |
-| [tapdata-connectors-iotdb-connector](https://github.com/iotdb-ecosystem/tapdata-connectors-iotdb-connector) | TapData Connectors sink that writes insert events to IoTDB 2.0 Table model tables over JDBC (millisecond precision only) | Java | Independent |
+| [tapdata-iotdb-connector](https://github.com/iotdb-ecosystem/tapdata-iotdb-connector) | TapData Connectors sink that writes insert events to IoTDB 2.0 Table model tables over JDBC (millisecond precision only) | Java | Independent |
 | [shifu-iotdb-connector](https://github.com/iotdb-ecosystem/shifu-iotdb-connector) | Shifu TelemetryService sink connector for Apache IoTDB Table and Tree models | Go | Upstream candidate |
 
 ## Clients, ORM and storage adapters
