@@ -23,6 +23,7 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotdb-rsyslog-output](https://github.com/iotdb-ecosystem/iotdb-rsyslog-output) | rsyslog output module (omiotdb) that ships log records into IoTDB table databases | C | Independent |
 | [iotdb-tsarchive-sink](https://github.com/iotdb-ecosystem/iotdb-tsarchive-sink) | Waveform archive sink that stores miniSEED/SeedLink archives in IoTDB | C | Independent |
 | [tapdata-iotdb-connector](https://github.com/iotdb-ecosystem/tapdata-iotdb-connector) | TapData Connectors sink that writes insert events to IoTDB 2.0 Table model tables over JDBC (millisecond precision only) | Java | Independent |
+| [shifu-iotdb-connector](https://github.com/iotdb-ecosystem/shifu-iotdb-connector) | Shifu TelemetryService sink connector for Apache IoTDB Table and Tree models | Go | Upstream candidate |
 
 ## Clients, ORM and storage adapters
 
@@ -42,6 +43,7 @@ Community-built connectors, adapters and tools for **Apache IoTDB**, developed i
 | [iotsharp-timeseries-provider](https://github.com/iotdb-ecosystem/iotsharp-timeseries-provider) | ADO.NET provider for the tree and table models over REST, no native client required | C# | Upstream candidate |
 | [iotdb-sentinel-metrics](https://github.com/iotdb-ecosystem/iotdb-sentinel-metrics) | Sentinel Dashboard metrics storage adapter for IoTDB, tree and table models | Java | Independent |
 | [xbatis-iotdb](https://github.com/iotdb-ecosystem/xbatis-iotdb) | Xbatis extension for the IoTDB 2.0 Table model: DDL generation, JDBC URL parsing and MyBatis prepared-query workaround | Java | Independent |
+| [nutz-iotdb-adapter](https://github.com/iotdb-ecosystem/nutz-iotdb-adapter) | Nutz JDBC dialect and DAO bootstrap for the IoTDB Table and Tree models | Java | Upstream candidate |
 
 ## Tools and user interfaces
 
